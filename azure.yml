@@ -1,0 +1,14 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: echo "Hello, Azure DevOps!"
+  displayName: 'Run a one-line script'
+
+- script: |
+    echo "Build started..."
+    echo "Running build tasks..."
+  displayName: 'Build Step'
